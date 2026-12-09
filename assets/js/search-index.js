@@ -101,6 +101,15 @@ window.BWT_INDEX = [
     keys: "lien he hotline tu van bao hanh lap dat dai ly showroom dia chi ban do doi tra"
   },
   {
+    url: "/barrier-quyen-loi-nguoi-dung-bo-tien-loc-chinh-hang",
+    type: "Bài viết",
+    title: "Barrier đảm bảo quyền lợi người dùng khi lựa chọn bộ tiền lọc chính hãng",
+    desc: "Mua bộ tiền lọc chính hãng qua đơn vị có chuyên môn giúp người dùng có đúng thông tin sản phẩm, lõi thay thế phù hợp và được hỗ trợ kỹ thuật trong suốt quá trình sử dụng.",
+    price: "",
+    img: "assets/img/bai-quyen-loi-cover.webp",
+    keys: "chinh hang quyen loi bao hanh lap dat ho tro ky thuat loi thay the one touch thay loi lich thay loi bo tien loc may dien giai the gioi dien giai phan phoi"
+  },
+  {
     url: "/giai-phap-tien-loc-bwt-barrier-cho-may-dien-giai",
     type: "Bài viết",
     title: "Giải pháp tiền lọc Barrier dành cho máy điện giải phù hợp với nguồn nước tại Việt Nam",
