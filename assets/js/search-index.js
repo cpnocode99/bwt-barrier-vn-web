@@ -101,6 +101,15 @@ window.BWT_INDEX = [
     keys: "lien he hotline tu van bao hanh lap dat dai ly showroom dia chi ban do doi tra"
   },
   {
+    url: "/giai-phap-tien-loc-bwt-barrier-cho-may-dien-giai",
+    type: "Bài viết",
+    title: "Giải pháp tiền lọc BWT Barrier dành cho máy điện giải phù hợp với nguồn nước tại Việt Nam",
+    desc: "Nước cứng có thể gây đóng cặn trên điện cực máy điện giải. Bộ tiền lọc BWT Barrier ion M, ion H được phát triển theo đặc điểm nguồn nước tại Việt Nam.",
+    price: "",
+    img: "assets/img/bai-tien-loc-cover.webp",
+    keys: "tien loc tien xu ly may dien giai nuoc cung do cung can khoang dien cuc trao doi ion ion exchange bypass nano plus than hoat tinh bac ion m ion h the gioi dien giai"
+  },
+  {
     url: "/bwt-barrier-chon-the-gioi-dien-giai-lam-doi-tac",
     type: "Bài viết",
     title: "BWT Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp tiền xử lý nước tại Việt Nam",
