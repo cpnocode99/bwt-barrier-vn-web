@@ -101,6 +101,15 @@ window.BWT_INDEX = [
     keys: "lien he hotline tu van bao hanh lap dat dai ly showroom dia chi ban do doi tra"
   },
   {
+    url: "/bwt-barrier-chon-the-gioi-dien-giai-lam-doi-tac",
+    type: "Bài viết",
+    title: "BWT Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp tiền xử lý nước tại Việt Nam",
+    desc: "Tại Việt Nam, BWT Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp tiền xử lý dành cho máy lọc nước điện giải ion kiềm.",
+    price: "",
+    img: "assets/img/bai-doi-tac-cover.webp",
+    keys: "doi tac the gioi dien giai phan phoi chinh hang bo tien loc tien xu ly may dien giai ion kiem digi water tin tuc hop tac"
+  },
+  {
     url: "/loc-nuoc-dau-nguon-la-gi",
     type: "Bài viết",
     title: "Lọc nước đầu nguồn là gì? Khi nào gia đình nên lắp hệ thống lọc tổng",

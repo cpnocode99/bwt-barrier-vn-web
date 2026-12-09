@@ -471,6 +471,9 @@ table.spec td{color:var(--navy);font-weight:600}
 .post__body .tblwrap{margin:1.2em 0 1.6em}
 .post__body table.spec{min-width:520px}
 .post__body table.spec th{width:auto;white-space:nowrap}
+.post__fig{margin:1.6em 0}
+.post__fig img{display:block;width:100%;height:auto;border-radius:var(--r-lg);box-shadow:var(--shadow-lg)}
+.post__fig figcaption{margin-top:.6em;font-size:.88rem;color:var(--muted);text-align:center}
 @media(max-width:700px){.post__head{padding:40px 0 100px}.post__cover{margin-top:-80px}.post__body{font-size:1rem}}
 
 /* ---------- Fixed contact dock ---------- */
