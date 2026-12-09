@@ -27,24 +27,24 @@ ARTICLES = [
     # ================================================================== 00 (tin tức)
     {
         "slug": "giai-phap-tien-loc-bwt-barrier-cho-may-dien-giai",
-        "title": "Giải pháp tiền lọc BWT Barrier dành cho máy điện giải phù hợp với nguồn nước tại Việt Nam",
-        "seo_title": "Tiền lọc BWT Barrier cho máy điện giải theo nguồn nước Việt Nam",
+        "title": "Giải pháp tiền lọc Barrier dành cho máy điện giải phù hợp với nguồn nước tại Việt Nam",
+        "seo_title": "Tiền lọc Barrier cho máy điện giải theo nguồn nước Việt Nam",
         "desc": "Đặc điểm nguồn nước Việt Nam, ảnh hưởng của nước cứng tới máy điện giải và công nghệ trao đổi "
-                "ion trong bộ tiền lọc BWT Barrier ion M, ion H.",
+                "ion trong bộ tiền lọc Barrier ion M, ion H.",
         "topic": "tin-tuc",
         "topic_label": "Tin tức",
         "date": "2026-12-09",
         "cover": "assets/img/bai-tien-loc-cover.webp",
-        "cover_alt": "Bộ ba lõi tiền lọc BWT Barrier bên cạnh các lớp vật liệu lọc: hạt trao đổi ion, than hoạt tính, sợi lọc",
+        "cover_alt": "Bộ ba lõi tiền lọc Barrier bên cạnh các lớp vật liệu lọc: hạt trao đổi ion, than hoạt tính, sợi lọc",
         "excerpt": "Nước cứng có thể gây đóng cặn trên điện cực máy điện giải. Bộ tiền lọc "
-                   "BWT Barrier ion M, ion H được phát triển theo đặc điểm nguồn nước tại Việt Nam.",
+                   "Barrier ion M, ion H được phát triển theo đặc điểm nguồn nước tại Việt Nam.",
         "keys": "tien loc tien xu ly may dien giai nuoc cung do cung can khoang dien cuc trao doi ion "
                 "ion exchange bypass nano plus than hoat tinh bac ion m ion h the gioi dien giai",
         "body": """
-<p>Trong quá trình nghiên cứu và phát triển giải pháp tiền lọc BWT Barrier ion tại Việt Nam, một phần dữ liệu
+<p>Trong quá trình nghiên cứu và phát triển giải pháp tiền lọc Barrier ion tại Việt Nam, một phần dữ liệu
 thực tế được chúng tôi tiếp nhận từ <a %(TGDG)s>Thế Giới Điện Giải</a>. Với kinh nghiệm khảo sát và xử lý
 nguồn nước tại nhiều tỉnh thành trên cả nước, đối tác đã tích lũy thông tin từ những trường hợp có độ cứng cao
-và các nguồn nước cần phối hợp nhiều công đoạn xử lý. Đây là cơ sở quan trọng để BWT Barrier hiểu rõ hơn yêu
+và các nguồn nước cần phối hợp nhiều công đoạn xử lý. Đây là cơ sở quan trọng để Barrier hiểu rõ hơn yêu
 cầu của thị trường Việt Nam.</p>
 
 <h2>1. Đặc điểm nguồn nước đặt ra yêu cầu riêng cho máy điện giải tại Việt Nam</h2>
@@ -72,15 +72,15 @@ của máy.</p>
 nghiệm kiểm tra máy điện giải trong quá trình sử dụng của Thế Giới Điện Giải giúp chúng tôi có thêm góc nhìn
 thực tế về vấn đề này khi xây dựng giải pháp kiểm soát độ cứng ở giai đoạn tiền xử lý.</p>
 
-<h2>2. Công nghệ xử lý nước trong bộ tiền lọc BWT Barrier</h2>
+<h2>2. Công nghệ xử lý nước trong bộ tiền lọc Barrier</h2>
 
 <h3>2.1. Kiểm soát khoáng chất bằng công nghệ trao đổi ion</h3>
-<p>Chúng tôi ứng dụng công nghệ iON-Exchange ByPass Plus trong các dòng bộ tiền lọc BWT Barrier ion nhằm hỗ trợ
+<p>Chúng tôi ứng dụng công nghệ iON-Exchange ByPass Plus trong các dòng bộ tiền lọc Barrier ion nhằm hỗ trợ
 điều chỉnh thành phần ion trong nước.</p>
 
 <figure class="post__fig">
   <img src="assets/img/bai-tien-loc-trao-doi-ion.webp" width="1672" height="941" loading="lazy"
-       alt="Sơ đồ dòng nước đi qua ba lõi tiền lọc BWT Barrier, lõi giữa chứa hạt trao đổi ion">
+       alt="Sơ đồ dòng nước đi qua ba lõi tiền lọc Barrier, lõi giữa chứa hạt trao đổi ion">
 </figure>
 
 <p>Công nghệ trao đổi ion hoạt động dựa trên khả năng tương tác giữa vật liệu xử lý và các ion hòa tan. Đối với
@@ -108,22 +108,22 @@ Barrier ion nhằm đáp ứng các yêu cầu tiền xử lý khác nhau.</p>
 điện giải. Phạm vi và khả năng xử lý cụ thể phụ thuộc vào cấu hình lõi lọc, chất lượng nguồn nước và điều kiện
 vận hành.</p>
 
-<h2>3. Các dòng bộ tiền lọc BWT Barrier dành cho từng điều kiện nguồn nước</h2>
+<h2>3. Các dòng bộ tiền lọc Barrier dành cho từng điều kiện nguồn nước</h2>
 
-<h3>3.1. BWT Barrier ion M</h3>
-<p><a href="bo-tien-xu-ly-bwt-barrier-ion-m.html">BWT Barrier ion M</a> được phát triển với định hướng điều
+<h3>3.1. Barrier ion M</h3>
+<p><a href="bo-tien-xu-ly-bwt-barrier-ion-m.html">Barrier ion M</a> được phát triển với định hướng điều
 chỉnh thành phần khoáng chất và chuẩn bị nguồn nước trước khi đưa vào máy điện giải.</p>
 <p>Sản phẩm tích hợp các công nghệ xử lý trong một hệ thống tiền lọc, phù hợp với nhu cầu bố trí thiết bị tại
-khu vực sử dụng nước của gia đình. Việc lựa chọn BWT Barrier ion M cần căn cứ vào đặc điểm nguồn nước và yêu
+khu vực sử dụng nước của gia đình. Việc lựa chọn Barrier ion M cần căn cứ vào đặc điểm nguồn nước và yêu
 cầu vận hành của máy điện giải kết nối phía sau.</p>
 
-<h3>3.2. BWT Barrier ion H</h3>
+<h3>3.2. Barrier ion H</h3>
 <p>Đối với những khu vực có nguồn nước với độ cứng cao, chúng tôi phát triển phiên bản
-<a href="bo-tien-xu-ly-bwt-barrier-ion-h.html">BWT Barrier ion H</a> nhằm hỗ trợ kiểm soát các thành phần gây
+<a href="bo-tien-xu-ly-bwt-barrier-ion-h.html">Barrier ion H</a> nhằm hỗ trợ kiểm soát các thành phần gây
 hình thành cặn khoáng.</p>
 <p>Kinh nghiệm xử lý nguồn nước có độ cứng cao của Thế Giới Điện Giải là cơ sở tham khảo để chúng tôi đánh giá
-phạm vi ứng dụng của phiên bản BWT Barrier ion H tại Việt Nam.</p>
-<p>Việc phát triển các phiên bản BWT Barrier ion khác nhau phản ánh định hướng của BWT Barrier trong việc xây
+phạm vi ứng dụng của phiên bản Barrier ion H tại Việt Nam.</p>
+<p>Việc phát triển các phiên bản Barrier ion khác nhau phản ánh định hướng của Barrier trong việc xây
 dựng giải pháp tiền xử lý theo đặc điểm nguồn nước, thay vì áp dụng một cấu hình chung cho mọi gia đình.</p>
 
 <h2>4. Phát triển giải pháp tiền lọc phù hợp với điều kiện sử dụng thực tế</h2>
@@ -157,12 +157,12 @@ khi lắp đặt.</p>
 bổ sung công đoạn xử lý trước bộ tiền lọc. Chúng tôi coi trọng năng lực này để sản phẩm được ứng dụng đúng phạm vi
 kỹ thuật.</p>
 
-<h2>5. Lựa chọn giải pháp tiền lọc BWT Barrier tại Việt Nam</h2>
+<h2>5. Lựa chọn giải pháp tiền lọc Barrier tại Việt Nam</h2>
 <p>Chúng tôi coi sự am hiểu nguồn nước địa phương và kinh nghiệm triển khai của Thế Giới Điện Giải là nền tảng
-quan trọng trong quá trình phát triển giải pháp tiền lọc BWT Barrier tại Việt Nam. Sự hợp tác kết nối năng lực
+quan trọng trong quá trình phát triển giải pháp tiền lọc Barrier tại Việt Nam. Sự hợp tác kết nối năng lực
 nghiên cứu công nghệ của chúng tôi với chuyên môn xử lý nước của đối tác
 (<a href="bwt-barrier-chon-the-gioi-dien-giai-lam-doi-tac.html">xem thêm về quan hệ đối tác</a>).</p>
-<p>Để lựa chọn cấu hình tiền lọc BWT Barrier phù hợp với nguồn nước và máy điện giải đang sử dụng, quý khách hàng
+<p>Để lựa chọn cấu hình tiền lọc Barrier phù hợp với nguồn nước và máy điện giải đang sử dụng, quý khách hàng
 có thể trao đổi trực tiếp với đội ngũ chuyên môn của Thế Giới Điện Giải.</p>
 """,
     },
@@ -170,29 +170,29 @@ có thể trao đổi trực tiếp với đội ngũ chuyên môn của Thế G
     # ================================================================== 0 (tin tức)
     {
         "slug": "bwt-barrier-chon-the-gioi-dien-giai-lam-doi-tac",
-        "title": "BWT Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp tiền xử lý nước tại Việt Nam",
-        "seo_title": "BWT Barrier chọn Thế Giới Điện Giải làm đối tác tại Việt Nam",
-        "desc": "BWT Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển và phân phối bộ tiền lọc dành "
+        "title": "Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp tiền xử lý nước tại Việt Nam",
+        "seo_title": "Barrier chọn Thế Giới Điện Giải làm đối tác tại Việt Nam",
+        "desc": "Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển và phân phối bộ tiền lọc dành "
                 "cho máy lọc nước điện giải ion kiềm tại Việt Nam. Lý do và định hướng hợp tác.",
         "topic": "tin-tuc",
         "topic_label": "Tin tức",
         "date": "2026-12-08",
         "cover": "assets/img/bai-doi-tac-cover.webp",
-        "cover_alt": "Logo BWT Barrier và Thế Giới Điện Giải trên nền sóng nước xanh nhạt",
-        "excerpt": "Tại Việt Nam, BWT Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp "
+        "cover_alt": "Logo Barrier và Thế Giới Điện Giải trên nền sóng nước xanh nhạt",
+        "excerpt": "Tại Việt Nam, Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp "
                    "tiền xử lý dành cho máy lọc nước điện giải ion kiềm.",
         "keys": "doi tac the gioi dien giai phan phoi chinh hang bo tien loc tien xu ly may dien giai ion kiem "
                 "digi water r&d center tin tuc hop tac",
         "body": """
-<p>Từ nền tảng công nghệ vật liệu lọc và trao đổi ion của BWT Barrier, chúng tôi chú trọng phát triển giải
+<p>Từ nền tảng công nghệ vật liệu lọc và trao đổi ion của Barrier, chúng tôi chú trọng phát triển giải
 pháp tiền xử lý phù hợp với từng thị trường. Tại Việt Nam, chúng tôi lựa chọn <a %(TGDG)s>Thế Giới Điện
 Giải</a> làm đối tác phát triển giải pháp xử lý nước dành cho máy lọc nước điện giải iON kiềm, dựa trên kinh
 nghiệm chuyên ngành và năng lực nghiên cứu nguồn nước của đối tác.</p>
-<p>Sự lựa chọn này xuất phát từ đặc thù kỹ thuật của sản phẩm BWT Barrier và kinh nghiệm của Thế Giới Điện
+<p>Sự lựa chọn này xuất phát từ đặc thù kỹ thuật của sản phẩm Barrier và kinh nghiệm của Thế Giới Điện
 Giải trong lĩnh vực máy điện giải, thiết bị xử lý nước. Đây là những yếu tố quan trọng để sản phẩm được tư
 vấn, lắp đặt và sử dụng phù hợp với điều kiện nguồn nước tại Việt Nam.</p>
 
-<h2>1. Định hướng của BWT Barrier khi lựa chọn đối tác tại Việt Nam</h2>
+<h2>1. Định hướng của Barrier khi lựa chọn đối tác tại Việt Nam</h2>
 
 <h3>1.1. Phân phối sản phẩm gắn liền với năng lực chuyên môn</h3>
 <p>Khác với những thiết bị lọc nước sử dụng độc lập, bộ tiền lọc dành cho máy điện giải cần được lựa chọn
@@ -200,12 +200,12 @@ dựa trên đặc điểm nguồn nước và yêu cầu vận hành của thi�
 <p>Chúng tôi chú trọng khả năng am hiểu công nghệ xử lý nước của đơn vị phân phối. Đối tác cần nhận diện
 được những vấn đề thường gặp ở nguồn nước, hiểu chức năng của từng dòng sản phẩm và đánh giá khả năng tương
 thích với máy điện giải.</p>
-<p>Việc lựa chọn một doanh nghiệp có chuyên môn về cả hai nhóm thiết bị giúp BWT Barrier duy trì định hướng
+<p>Việc lựa chọn một doanh nghiệp có chuyên môn về cả hai nhóm thiết bị giúp Barrier duy trì định hướng
 phát triển sản phẩm tại Việt Nam, từ khâu giới thiệu công nghệ đến quá trình đưa thiết bị vào sử dụng.</p>
 
 <figure class="post__fig">
   <img src="assets/img/bai-doi-tac-loi-loc.webp" width="1672" height="941" loading="lazy"
-       alt="Bộ ba lõi lọc BWT Barrier: lõi cặn, lõi bổ sung magie và lõi hậu lọc">
+       alt="Bộ ba lõi lọc Barrier: lõi cặn, lõi bổ sung magie và lõi hậu lọc">
 </figure>
 
 <h3>1.2. Đáp ứng đặc điểm của thị trường Việt Nam</h3>
@@ -217,7 +217,7 @@ hơn nhu cầu của người sử dụng.</p>
 <p>Đây cũng là lý do chúng tôi hướng đến việc hợp tác với doanh nghiệp chuyên sâu về thiết bị xử lý nước, thay
 vì chỉ tập trung mở rộng điểm bán.</p>
 
-<h2>2. Vì sao BWT Barrier lựa chọn Thế Giới Điện Giải?</h2>
+<h2>2. Vì sao Barrier lựa chọn Thế Giới Điện Giải?</h2>
 
 <h3>2.1. Kinh nghiệm trong lĩnh vực máy lọc nước điện giải ion kiềm</h3>
 <p>Thế Giới Điện Giải là đơn vị chuyên sâu, dày dặn kinh nghiệm trong lĩnh vực máy lọc nước điện giải ion
@@ -247,18 +247,18 @@ hợp với mục tiêu phát triển các sản phẩm tiền xử lý dựa tr
 <p>Bộ tiền lọc là một phần trong hệ thống nước sử dụng máy điện giải. Vì vậy, hiệu quả vận hành còn phụ thuộc
 vào cách bố trí thiết bị, điều kiện cấp nước và sự phù hợp giữa các thành phần trong hệ thống.</p>
 <p>Năng lực tư vấn và triển khai đồng bộ của Thế Giới Điện Giải là yếu tố có ý nghĩa đối với định hướng phân
-phối sản phẩm BWT Barrier. Khách hàng có thể tìm hiểu bộ tiền lọc cùng với máy điện giải đang sử dụng hoặc dự
+phối sản phẩm Barrier. Khách hàng có thể tìm hiểu bộ tiền lọc cùng với máy điện giải đang sử dụng hoặc dự
 kiến lắp đặt, thay vì phải lựa chọn từng thiết bị riêng lẻ.</p>
 
-<h2>3. Phát triển hệ thống phân phối BWT Barrier gắn với chất lượng sản phẩm</h2>
+<h2>3. Phát triển hệ thống phân phối Barrier gắn với chất lượng sản phẩm</h2>
 <p>Chúng tôi hướng đến việc xây dựng hệ thống phân phối có khả năng duy trì chất lượng sản phẩm từ thời điểm
 cung cấp đến quá trình sử dụng thực tế.</p>
 <p>Điều này bao gồm việc giới thiệu đúng chức năng thiết bị, cung cấp thông tin sản phẩm rõ ràng và hỗ trợ
 khách hàng tiếp cận các vật tư thay thế phù hợp trong quá trình vận hành.</p>
-<p>Việc phối hợp với đơn vị có chuyên môn về máy điện giải cũng giúp BWT Barrier duy trì tính đồng bộ giữa
+<p>Việc phối hợp với đơn vị có chuyên môn về máy điện giải cũng giúp Barrier duy trì tính đồng bộ giữa
 định hướng công nghệ của chúng tôi và nhu cầu của người tiêu dùng Việt Nam.</p>
 
-<h2>4. Địa chỉ tìm hiểu bộ tiền lọc BWT Barrier chính hãng tại Việt Nam</h2>
+<h2>4. Địa chỉ tìm hiểu bộ tiền lọc Barrier chính hãng tại Việt Nam</h2>
 <p>Với định hướng phát triển sản phẩm dựa trên kiến thức xử lý nước, chúng tôi lựa chọn Thế Giới Điện Giải
 làm đối tác phát triển giải pháp tiền xử lý và phân phối các dòng
 <a href="bo-tien-xu-ly-bwt-barrier-ion-m.html">bộ tiền lọc dành cho máy điện giải</a> tại Việt Nam.</p>
