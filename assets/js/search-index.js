@@ -124,7 +124,7 @@ window.BWT_INDEX = [
     title: "Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp tiền xử lý nước tại Việt Nam",
     desc: "Tại Việt Nam, Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp tiền xử lý dành cho máy lọc nước điện giải ion kiềm.",
     price: "",
-    img: "assets/img/bai-doi-tac-cover.webp",
+    img: "assets/img/bai-doi-tac-cover-v2.webp",
     keys: "doi tac the gioi dien giai phan phoi chinh hang bo tien loc tien xu ly may dien giai ion kiem digi water tin tuc hop tac"
   },
   {

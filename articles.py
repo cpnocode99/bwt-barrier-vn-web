@@ -322,7 +322,7 @@ có thể trao đổi trực tiếp với đội ngũ chuyên môn của Thế G
         "topic": "tin-tuc",
         "topic_label": "Tin tức",
         "date": "2026-12-08",
-        "cover": "assets/img/bai-doi-tac-cover.webp",
+        "cover": "assets/img/bai-doi-tac-cover-v2.webp",
         "cover_alt": "Logo Barrier và Thế Giới Điện Giải trên nền sóng nước xanh nhạt",
         "excerpt": "Tại Việt Nam, Barrier lựa chọn Thế Giới Điện Giải làm đối tác phát triển giải pháp "
                    "tiền xử lý dành cho máy lọc nước điện giải ion kiềm.",
@@ -365,7 +365,7 @@ vì chỉ tập trung mở rộng điểm bán.</p>
 <h2>2. Vì sao Barrier lựa chọn Thế Giới Điện Giải?</h2>
 
 <h3>2.1. Kinh nghiệm trong lĩnh vực máy lọc nước điện giải ion kiềm</h3>
-<p>Thế Giới Điện Giải là đơn vị chuyên sâu, dày dặn kinh nghiệm trong lĩnh vực máy lọc nước điện giải ion
+<p><a %(TGDG)s>Thế Giới Điện Giải</a> là đơn vị chuyên sâu, dày dặn kinh nghiệm trong lĩnh vực máy lọc nước điện giải ion
 kiềm và thiết bị xử lý nước tại Việt Nam.</p>
 <p>Quá trình kinh doanh nhiều dòng máy điện giải với đặc điểm công nghệ khác nhau giúp doanh nghiệp tích lũy
 kiến thức về yêu cầu nguồn nước đầu vào, cấu hình thiết bị và những vấn đề có thể phát sinh trong quá trình
