@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 # ============================================================
 # DỮ LIỆU CHUNG
 # ============================================================
-SITE_NAME = "Trung tâm bảo hành BWT Barrier"
+SITE_NAME = "Trung tâm bảo hành Barrier"
 DOMAIN = "https://bwtbarrier.com.vn"
 
 # >>> THÔNG TIN LIÊN HỆ — sửa 3 dòng dưới đây là đổi toàn site <<<
@@ -38,7 +38,7 @@ PRODUCTS = [
     # ---------------- Máy lọc nước ----------------
     {
         "slug": "may-loc-nuoc-bwt-barrier-m",
-        "name": "Máy lọc nước BWT Barrier M",
+        "name": "Máy lọc nước Barrier M",
         "short": "Giàu dưỡng chất Mg+ và Zn, giữ khoáng tự nhiên, không dùng điện và không xả nước thải.",
         "cat": "may-loc",
         "cat_label": "Máy lọc nước",
@@ -46,7 +46,7 @@ PRODUCTS = [
         "price_note": "Gọi hotline để nhận báo giá",
         "sibling": ("may-loc-nuoc-bwt-barrier-m-co-bo-dem", "Bản kèm bộ đếm Water Meter"),
         "images": [
-            ("assets/img/bwt-barrier-m-hero.webp", "Máy lọc nước BWT Barrier M — bộ 3 lõi và vòi nước"),
+            ("assets/img/bwt-barrier-m-hero.webp", "Máy lọc nước Barrier M — bộ 3 lõi và vòi nước"),
         ],
         "usps": [
             "Công nghệ Magnesium Mineralizer bổ sung Mg+ theo bằng sáng chế châu Âu EP 2094611B1",
@@ -57,7 +57,7 @@ PRODUCTS = [
             "Lắp âm dưới chậu rửa, chỉ chiếm 240 x 150 x 330 mm",
         ],
         "specs": [
-            ("Thương hiệu", "BWT Barrier"),
+            ("Thương hiệu", "Barrier"),
             ("Công nghệ lọc", "Ion-Exchange ByPass+, Magnesium Mineralizer, Nano Plus, Than hoạt tính tẩm bạc"),
             ("Công suất lọc định mức", "8.000 lít (khoảng 12 tháng sử dụng)"),
             ("Tốc độ tạo nước", "2 lít/phút"),
@@ -70,8 +70,8 @@ PRODUCTS = [
             ("Bảo hành", "36 tháng"),
         ],
         "intro": [
-            "BWT Barrier M là mẫu máy lọc nước gia đình phổ biến của dòng BWT Barrier tại Việt Nam. "
-            "Thay vì loại bỏ cả khoáng chất như màng RO, BWT Barrier M giữ lại canxi, magie và kẽm ở hàm lượng "
+            "Barrier M là mẫu máy lọc nước gia đình phổ biến của dòng Barrier tại Việt Nam. "
+            "Thay vì loại bỏ cả khoáng chất như màng RO, Barrier M giữ lại canxi, magie và kẽm ở hàm lượng "
             "tối ưu, đồng thời bổ sung thêm Mg+ qua công nghệ Magnesium Mineralizer được cấp bằng sáng chế châu Âu.",
             "Cụm lọc được đúc nguyên khối và gắn nhanh theo cơ chế One Touch, nên bạn có thể tự thay lõi "
             "tại nhà trong chưa đầy một phút mà không cần dụng cụ, không lo rò rỉ hay nhiễm khuẩn ngược.",
@@ -80,18 +80,18 @@ PRODUCTS = [
     },
     {
         "slug": "may-loc-nuoc-bwt-barrier-l",
-        "name": "Máy lọc nước BWT Barrier L",
-        "short": "Bản nâng cấp của dòng BWT Barrier: lõi 10.000 lít, dùng bền hơn khoảng 25% so với BWT Barrier M.",
+        "name": "Máy lọc nước Barrier L",
+        "short": "Bản nâng cấp của dòng Barrier: lõi 10.000 lít, dùng bền hơn khoảng 25% so với Barrier M.",
         "cat": "may-loc",
         "cat_label": "Máy lọc nước",
         "price": "Liên hệ",
         "price_note": "Gọi hotline để nhận báo giá",
         "sibling": ("may-loc-nuoc-bwt-barrier-l-co-bo-dem", "Bản kèm bộ đếm Water Meter"),
         "images": [
-            ("assets/img/bwt-barrier-l-hero.webp", "Máy lọc nước BWT Barrier L — bộ 3 lõi và vòi nước"),
+            ("assets/img/bwt-barrier-l-hero.webp", "Máy lọc nước Barrier L — bộ 3 lõi và vòi nước"),
         ],
         "usps": [
-            "Tuổi thọ lõi 10.000 lít — dài hơn khoảng 25% so với bản BWT Barrier M",
+            "Tuổi thọ lõi 10.000 lít — dài hơn khoảng 25% so với bản Barrier M",
             "Bộ lõi Ion-Exchange ByPass Plus + Nano Plus + than hoạt tính tẩm bạc",
             "Bổ sung magie, giữ vi khoáng có lợi, loại bỏ clo, kim loại nặng, vi khuẩn",
             "Không dùng điện, không nước thải, không cần bình áp",
@@ -99,7 +99,7 @@ PRODUCTS = [
             "Thiết kế âm tủ gọn gàng, chỉ chiếm 240 x 150 x 330 mm",
         ],
         "specs": [
-            ("Thương hiệu", "BWT Barrier"),
+            ("Thương hiệu", "Barrier"),
             ("Công nghệ lọc", "Ion-Exchange ByPass Plus, Nano Plus, Silver-Impregnated Carbon"),
             ("Công suất lọc định mức", "10.000 lít (khoảng 12 tháng sử dụng)"),
             ("Tốc độ tạo nước", "2 lít/phút"),
@@ -112,9 +112,9 @@ PRODUCTS = [
             ("Bảo hành", "36 tháng"),
         ],
         "intro": [
-            "BWT Barrier L là bản nâng cấp của dòng máy lọc nước âm tủ BWT Barrier. Cùng triết lý “lọc sạch nhưng "
-            "giữ khoáng”, BWT Barrier L nâng tuổi thọ lõi lên 10.000 lít — tương đương khoảng 12 tháng cho hộ gia đình "
-            "4 người, dài hơn bản BWT Barrier M khoảng một phần tư.",
+            "Barrier L là bản nâng cấp của dòng máy lọc nước âm tủ Barrier. Cùng triết lý “lọc sạch nhưng "
+            "giữ khoáng”, Barrier L nâng tuổi thọ lõi lên 10.000 lít — tương đương khoảng 12 tháng cho hộ gia đình "
+            "4 người, dài hơn bản Barrier M khoảng một phần tư.",
             "Đây là lựa chọn phù hợp cho gia đình đông người hoặc văn phòng nhỏ, nơi lượng nước tiêu thụ mỗi ngày "
             "cao nên chi phí thay lõi theo năm là khoản đáng cân nhắc.",
         ],
@@ -122,7 +122,7 @@ PRODUCTS = [
     },
     {
         "slug": "may-loc-nuoc-bwt-barrier-h",
-        "name": "Máy lọc nước BWT Barrier H",
+        "name": "Máy lọc nước Barrier H",
         "short": "Chuyên cho nước cứng: làm mềm nước, hạn chế cáu cặn canxi mà vẫn giữ khoáng Ca – Mg – K cân bằng.",
         "cat": "may-loc",
         "cat_label": "Máy lọc nước",
@@ -130,7 +130,7 @@ PRODUCTS = [
         "price_note": "Gọi hotline để nhận báo giá",
         "sibling": ("may-loc-nuoc-bwt-barrier-h-co-bo-dem", "Bản kèm bộ đếm Water Meter"),
         "images": [
-            ("assets/img/bwt-barrier-h-hero.webp", "Máy lọc nước BWT Barrier H — bộ 3 lõi làm mềm nước cứng"),
+            ("assets/img/bwt-barrier-h-hero.webp", "Máy lọc nước Barrier H — bộ 3 lõi làm mềm nước cứng"),
         ],
         "usps": [
             "Lõi Softening chuyên làm mềm nước cứng, hạn chế cáu cặn canxi",
@@ -141,7 +141,7 @@ PRODUCTS = [
             "Được trung tâm tiếp nhận bảo hành và hỗ trợ thay lõi tại nhà",
         ],
         "specs": [
-            ("Thương hiệu", "BWT Barrier"),
+            ("Thương hiệu", "Barrier"),
             ("Công nghệ lọc", "Ion-Exchange ByPass+, Softening, Nano-Plus, Than hoạt tính tẩm bạc (Ag)"),
             ("Công suất lọc định mức", "8.000 lít (khoảng 12 tháng sử dụng)"),
             ("Tốc độ tạo nước", "2 lít/phút"),
@@ -155,7 +155,7 @@ PRODUCTS = [
         ],
         "intro": [
             "Nhiều khu vực tại Việt Nam dùng nước giếng khoan hoặc nước máy có độ cứng cao: ấm đun đóng cặn trắng, "
-            "nước pha trà nổi váng, thiết bị gia dụng nhanh hỏng. BWT Barrier H được thiết kế riêng cho tình huống này.",
+            "nước pha trà nổi váng, thiết bị gia dụng nhanh hỏng. Barrier H được thiết kế riêng cho tình huống này.",
             "Lõi số 2 Softening sử dụng hạt trao đổi ion kết hợp cơ chế ByPass+ — thay vì khử hết ion canxi và "
             "magie làm nước trở nên trơ, hệ thống chỉ đưa độ cứng về ngưỡng an toàn và giữ lại phần khoáng có lợi cho cơ thể.",
         ],
@@ -165,26 +165,26 @@ PRODUCTS = [
     # ---------------- Máy lọc nước có bộ đếm ----------------
     {
         "slug": "may-loc-nuoc-bwt-barrier-m-co-bo-dem",
-        "name": "Máy lọc nước BWT Barrier M có bộ đếm",
-        "short": "BWT Barrier M kèm bộ đếm Water Meter — hiển thị lượng nước đã lọc và thời điểm cần thay lõi.",
+        "name": "Máy lọc nước Barrier M có bộ đếm",
+        "short": "Barrier M kèm bộ đếm Water Meter — hiển thị lượng nước đã lọc và thời điểm cần thay lõi.",
         "cat": "co-bo-dem",
         "cat_label": "Có bộ đếm",
         "price": "Liên hệ",
         "price_note": "Gọi hotline để nhận báo giá",
         "sibling": ("may-loc-nuoc-bwt-barrier-m", "Bản không kèm bộ đếm"),
         "images": [
-            ("assets/img/bwt-barrier-m-meter-hero.webp", "Máy lọc nước BWT Barrier M kèm bộ đếm Water Meter"),
+            ("assets/img/bwt-barrier-m-meter-hero.webp", "Máy lọc nước Barrier M kèm bộ đếm Water Meter"),
         ],
         "usps": [
             "Bộ đếm Water Meter đo lưu lượng thực tế, báo phần trăm tuổi thọ lõi còn lại",
             "Không phải nhớ ngày thay lõi — thiết bị nhắc theo lượng nước đã dùng",
-            "Giữ nguyên bộ lõi 8.000 lít và công nghệ Magnesium Mineralizer của BWT Barrier M",
+            "Giữ nguyên bộ lõi 8.000 lít và công nghệ Magnesium Mineralizer của Barrier M",
             "Giữ lại khoáng chất có lợi Ca, Mg, Zn thay vì lọc sạch trơ như công nghệ RO",
             "Không dùng điện, không nước thải, tốc độ 2 lít/phút",
             "Lắp âm dưới chậu rửa, thay lõi One Touch tại nhà",
         ],
         "specs": [
-            ("Thương hiệu", "BWT Barrier"),
+            ("Thương hiệu", "Barrier"),
             ("Công nghệ lọc", "Ion-Exchange ByPass+, Magnesium Mineralizer, Nano Plus, Than hoạt tính tẩm bạc"),
             ("Công suất lọc định mức", "8.000 lít (khoảng 12 tháng sử dụng)"),
             ("Tốc độ tạo nước", "2 lít/phút"),
@@ -197,7 +197,7 @@ PRODUCTS = [
             ("Bảo hành", "36 tháng"),
         ],
         "intro": [
-            "Đây là bản BWT Barrier M đi kèm bộ đếm Water Meter — thiết bị đo lưu lượng gắn trực tiếp trên đường nước "
+            "Đây là bản Barrier M đi kèm bộ đếm Water Meter — thiết bị đo lưu lượng gắn trực tiếp trên đường nước "
             "vào máy. Màn hình hiển thị lượng nước đã lọc và phần tuổi thọ lõi còn lại, thay cho việc phải nhớ "
             "ngày lắp và ước lượng bằng cảm tính.",
             "Thay lõi muộn là lỗi thường gặp khiến nước đầu ra không còn đạt chất lượng như thiết kế. Với hộ gia "
@@ -207,18 +207,18 @@ PRODUCTS = [
     },
     {
         "slug": "may-loc-nuoc-bwt-barrier-l-co-bo-dem",
-        "name": "Máy lọc nước BWT Barrier L có bộ đếm",
-        "short": "BWT Barrier L lõi 10.000 lít kèm bộ đếm Water Meter theo dõi tuổi thọ lõi theo thời gian thực.",
+        "name": "Máy lọc nước Barrier L có bộ đếm",
+        "short": "Barrier L lõi 10.000 lít kèm bộ đếm Water Meter theo dõi tuổi thọ lõi theo thời gian thực.",
         "cat": "co-bo-dem",
         "cat_label": "Có bộ đếm",
         "price": "Liên hệ",
         "price_note": "Gọi hotline để nhận báo giá",
         "sibling": ("may-loc-nuoc-bwt-barrier-l", "Bản không kèm bộ đếm"),
         "images": [
-            ("assets/img/bwt-barrier-l-meter-hero.webp", "Máy lọc nước BWT Barrier L kèm bộ đếm Water Meter"),
+            ("assets/img/bwt-barrier-l-meter-hero.webp", "Máy lọc nước Barrier L kèm bộ đếm Water Meter"),
         ],
         "usps": [
-            "Cấu hình đầy đủ của dòng BWT Barrier: lõi 10.000 lít cộng bộ đếm Water Meter",
+            "Cấu hình đầy đủ của dòng Barrier: lõi 10.000 lít cộng bộ đếm Water Meter",
             "Bộ đếm hiển thị chính xác lượng nước đã lọc và thời điểm cần thay lõi",
             "Bộ lõi Ion-Exchange ByPass Plus + Nano Plus + than hoạt tính tẩm bạc",
             "Bổ sung magie, giữ vi khoáng có lợi, loại bỏ clo, kim loại nặng, vi khuẩn",
@@ -226,7 +226,7 @@ PRODUCTS = [
             "Thiết kế âm tủ gọn gàng, chỉ chiếm 240 x 150 x 330 mm",
         ],
         "specs": [
-            ("Thương hiệu", "BWT Barrier"),
+            ("Thương hiệu", "Barrier"),
             ("Công nghệ lọc", "Ion-Exchange ByPass Plus, Nano Plus, Silver-Impregnated Carbon"),
             ("Công suất lọc định mức", "10.000 lít (khoảng 12 tháng sử dụng)"),
             ("Tốc độ tạo nước", "2 lít/phút"),
@@ -239,7 +239,7 @@ PRODUCTS = [
             ("Bảo hành", "36 tháng"),
         ],
         "intro": [
-            "BWT Barrier L có bộ đếm là cấu hình đầy đủ của dòng máy lọc nước âm tủ BWT Barrier: lõi tuổi thọ "
+            "Barrier L có bộ đếm là cấu hình đầy đủ của dòng máy lọc nước âm tủ Barrier: lõi tuổi thọ "
             "10.000 lít đi cùng bộ đếm Water Meter gắn trực tiếp trên đường nước.",
             "Với gia đình đông người hoặc văn phòng nhỏ, lượng nước tiêu thụ mỗi ngày cao và việc theo dõi tuổi "
             "thọ lõi bằng cảm tính dễ dẫn tới thay muộn — bộ đếm giải quyết đúng điểm này.",
@@ -248,15 +248,15 @@ PRODUCTS = [
     },
     {
         "slug": "may-loc-nuoc-bwt-barrier-h-co-bo-dem",
-        "name": "Máy lọc nước BWT Barrier H có bộ đếm",
-        "short": "BWT Barrier H làm mềm nước cứng, kèm bộ đếm Water Meter báo thời điểm thay lõi.",
+        "name": "Máy lọc nước Barrier H có bộ đếm",
+        "short": "Barrier H làm mềm nước cứng, kèm bộ đếm Water Meter báo thời điểm thay lõi.",
         "cat": "co-bo-dem",
         "cat_label": "Có bộ đếm",
         "price": "Liên hệ",
         "price_note": "Gọi hotline để nhận báo giá",
         "sibling": ("may-loc-nuoc-bwt-barrier-h", "Bản không kèm bộ đếm"),
         "images": [
-            ("assets/img/bwt-barrier-h-meter-hero.webp", "Máy lọc nước BWT Barrier H kèm bộ đếm Water Meter"),
+            ("assets/img/bwt-barrier-h-meter-hero.webp", "Máy lọc nước Barrier H kèm bộ đếm Water Meter"),
         ],
         "usps": [
             "Lõi Softening chuyên làm mềm nước cứng, hạn chế cáu cặn canxi",
@@ -267,7 +267,7 @@ PRODUCTS = [
             "Không dùng điện, không nước thải, tốc độ 2 lít/phút",
         ],
         "specs": [
-            ("Thương hiệu", "BWT Barrier"),
+            ("Thương hiệu", "Barrier"),
             ("Công nghệ lọc", "Ion-Exchange ByPass+, Softening, Nano-Plus, Than hoạt tính tẩm bạc (Ag)"),
             ("Công suất lọc định mức", "8.000 lít (khoảng 12 tháng sử dụng)"),
             ("Tốc độ tạo nước", "2 lít/phút"),
@@ -280,7 +280,7 @@ PRODUCTS = [
             ("Bảo hành", "36 tháng"),
         ],
         "intro": [
-            "Bản BWT Barrier H đi kèm bộ đếm Water Meter. Với nguồn nước cứng, lõi làm mềm chịu tải nặng hơn bình "
+            "Bản Barrier H đi kèm bộ đếm Water Meter. Với nguồn nước cứng, lõi làm mềm chịu tải nặng hơn bình "
             "thường nên tuổi thọ thực tế có thể ngắn hơn con số 8.000 lít trên lý thuyết.",
             "Bộ đếm đo lưu lượng thật đi qua máy, nhờ đó bạn biết chính xác khi nào cần thay lõi thay vì ước "
             "lượng theo lịch — điều khá quan trọng ở khu vực nước giếng khoan.",
@@ -291,7 +291,7 @@ PRODUCTS = [
     # ---------------- Bộ tiền xử lý ----------------
     {
         "slug": "bo-tien-xu-ly-bwt-barrier-ion-m",
-        "name": "Bộ tiền xử lý nước BWT Barrier ion M",
+        "name": "Bộ tiền xử lý nước Barrier ion M",
         "short": "Bộ tiền lọc chuyên dụng cho máy điện giải ion kiềm — cân bằng pH và chống bám cặn điện cực.",
         "cat": "tien-xu-ly",
         "cat_label": "Bộ tiền xử lý",
@@ -299,7 +299,7 @@ PRODUCTS = [
         "price_note": "Gọi hotline để nhận báo giá",
         "sibling": None,
         "images": [
-            ("assets/img/ion-m-hero.webp", "Hộp bộ tiền xử lý nước BWT Barrier ion M"),
+            ("assets/img/ion-m-hero.webp", "Hộp bộ tiền xử lý nước Barrier ion M"),
         ],
         "usps": [
             "Cân bằng pH nước đầu vào, giúp máy điện giải đạt hiệu suất điện phân cao hơn tới 3 lần",
@@ -310,7 +310,7 @@ PRODUCTS = [
             "One Touch thay lõi nhanh, Smart Lock chống rò rỉ",
         ],
         "specs": [
-            ("Thương hiệu", "BWT Barrier"),
+            ("Thương hiệu", "Barrier"),
             ("Công nghệ lọc", "iON-Exchange ByPass Plus, Nano Plus, Silver Impregnated Carbon, iON-Exchange Fiber"),
             ("Công suất lọc định mức", "10.000 lít (khoảng 12 tháng sử dụng)"),
             ("Điện áp", "Không sử dụng điện"),
@@ -325,14 +325,14 @@ PRODUCTS = [
             "Máy điện giải ion kiềm chỉ hoạt động tốt khi nguồn nước đầu vào đủ sạch và có độ pH phù hợp. Nếu nước "
             "đầu vào còn clo dư, cặn canxi hay độ cứng cao, tấm điện cực sẽ đóng cặn rất nhanh — hiệu suất điện phân "
             "giảm dần và chi phí sửa chữa buồng điện phân là khoản đắt nhất của một chiếc máy ion kiềm.",
-            "Bộ tiền xử lý BWT Barrier ion M giải quyết đúng điểm này: xử lý nguồn nước trước khi vào máy, cân bằng pH, "
+            "Bộ tiền xử lý Barrier ion M giải quyết đúng điểm này: xử lý nguồn nước trước khi vào máy, cân bằng pH, "
             "chống bám cặn điện cực, đồng thời vẫn giữ lại nhóm khoáng Ca – Mg – Zn cần thiết cho quá trình điện phân.",
         ],
         "best_for": "Nhà đang dùng máy lọc nước ion kiềm với nguồn nước máy đô thị, muốn bảo vệ buồng điện phân.",
     },
     {
         "slug": "bo-tien-xu-ly-bwt-barrier-ion-h",
-        "name": "Bộ tiền xử lý nước BWT Barrier ion H",
+        "name": "Bộ tiền xử lý nước Barrier ion H",
         "short": "Phiên bản dành cho khu vực nước cứng — làm mềm nước trước khi vào máy điện giải ion kiềm.",
         "cat": "tien-xu-ly",
         "cat_label": "Bộ tiền xử lý",
@@ -340,7 +340,7 @@ PRODUCTS = [
         "price_note": "Gọi hotline để nhận báo giá",
         "sibling": None,
         "images": [
-            ("assets/img/ion-h-hero.webp", "Hộp bộ tiền xử lý nước BWT Barrier ion H"),
+            ("assets/img/ion-h-hero.webp", "Hộp bộ tiền xử lý nước Barrier ion H"),
         ],
         "usps": [
             "Làm mềm nước cứng trước khi vào máy điện giải — chống cáu cặn canxi trên buồng điện phân",
@@ -351,7 +351,7 @@ PRODUCTS = [
             "Không dùng điện, không nước thải, thiết kế nguyên khối âm tủ",
         ],
         "specs": [
-            ("Thương hiệu", "BWT Barrier"),
+            ("Thương hiệu", "Barrier"),
             ("Công nghệ lọc", "iON-Exchange ByPass Plus, Softening, Nano Plus, Silver Impregnated Carbon"),
             ("Công suất lọc định mức", "10.000 lít (khoảng 12 tháng sử dụng)"),
             ("Điện áp", "Không sử dụng điện"),
@@ -363,7 +363,7 @@ PRODUCTS = [
             ("Bảo hành", "36 tháng"),
         ],
         "intro": [
-            "BWT Barrier ion H là bản “nước cứng” của bộ tiền xử lý BWT Barrier. Cấu hình lõi được thay đổi để ưu tiên "
+            "Barrier ion H là bản “nước cứng” của bộ tiền xử lý Barrier. Cấu hình lõi được thay đổi để ưu tiên "
             "làm mềm nước — phù hợp với các khu vực dùng nước giếng khoan hoặc nước máy có độ cứng cao, nơi buồng "
             "điện phân của máy ion kiềm rất nhanh đóng cặn trắng.",
             "Sau khi qua bộ tiền xử lý, nước vào máy điện giải đã được khử clo, giảm độ cứng về ngưỡng an toàn và "
@@ -497,12 +497,12 @@ def header(active):
         items += '<li><a href="{h}"{c}>{l}</a></li>'.format(h=href, c=cur, l=label)
     return """<header class="hdr">
   <div class="wrap hdr__in">
-    <a class="logo" href="index.html" aria-label="BWT Barrier — trang chủ">{logo}</a>
+    <a class="logo" href="index.html" aria-label="Barrier — trang chủ">{logo}</a>
 
     <div class="search">
       <form class="search__form" role="search" action="tim-kiem.html" method="get">
-        <label class="visually-hidden" for="q">Tìm sản phẩm BWT Barrier</label>
-        <input class="search__input" id="q" name="q" type="search" placeholder="Tìm sản phẩm: BWT Barrier M, có bộ đếm, nước cứng…"
+        <label class="visually-hidden" for="q">Tìm sản phẩm Barrier</label>
+        <input class="search__input" id="q" name="q" type="search" placeholder="Tìm sản phẩm: Barrier M, có bộ đếm, nước cứng…"
                autocomplete="off" aria-controls="search-results">
         <button class="search__btn" type="submit" aria-label="Tìm kiếm">{ic}</button>
       </form>
@@ -564,10 +564,10 @@ def ld_org():
         "@type": "Organization",
         "@id": ORG_ID,
         "name": SITE_NAME,
-        "alternateName": "BWT Barrier",
+        "alternateName": "Barrier",
         "url": DOMAIN + "/",
         "description": "Trung tâm bảo hành và chăm sóc khách hàng cho máy lọc nước "
-                       "BWT Barrier tại Việt Nam.",
+                       "Barrier tại Việt Nam.",
         "logo": {
             "@type": "ImageObject", "@id": LOGO_ID,
             "url": abs_url("assets/img/barrier-logo-v2.webp"),
@@ -590,7 +590,7 @@ def ld_org():
             "areaServed": "VN",
             "availableLanguage": ["vi"],
         }],
-        "brand": {"@type": "Brand", "name": "BWT Barrier"},
+        "brand": {"@type": "Brand", "name": "Barrier"},
     }
 
 
@@ -677,7 +677,7 @@ def ld_product(p):
         "description": p["short"],
         "url": url,
         "image": [abs_url(src) for src, _ in p["images"]],
-        "brand": {"@type": "Brand", "name": "BWT Barrier"},
+        "brand": {"@type": "Brand", "name": "Barrier"},
         "category": "Máy lọc nước" if p["cat"] in ("may-loc", "co-bo-dem") else "Bộ tiền xử lý nước",
         "additionalProperty": [
             {"@type": "PropertyValue", "name": k, "value": v} for k, v in p["specs"]
@@ -719,7 +719,7 @@ def ld_itemlist():
     return {
         "@type": "ItemList",
         "@id": abs_url("san-pham.html") + "#itemlist",
-        "name": "Sản phẩm BWT Barrier",
+        "name": "Sản phẩm Barrier",
         "numberOfItems": len(PRODUCTS),
         "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": x["name"],
@@ -773,7 +773,7 @@ def footer():
       <div>
         <a class="logo logo--ftr" href="index.html">{logo}</a>
         <p class="ftr__about">
-          Trung tâm bảo hành và chăm sóc khách hàng cho máy lọc nước BWT Barrier:
+          Trung tâm bảo hành và chăm sóc khách hàng cho máy lọc nước Barrier:
           tiếp nhận bảo hành, thay lõi chính hãng và hỗ trợ kỹ thuật trên toàn quốc.
         </p>
       </div>
@@ -847,8 +847,8 @@ def cta_band():
   <div class="wrap">
     <div class="cta">
       <div>
-        <h2>Trung tâm bảo hành BWT Barrier</h2>
-        <p>Tiếp nhận đăng ký bảo hành, cung cấp cụm lõi thay thế định kỳ và tư vấn xử lý kỹ thuật cho dòng máy lọc nước BWT Barrier.</p>
+        <h2>Trung tâm bảo hành Barrier</h2>
+        <p>Tiếp nhận đăng ký bảo hành, cung cấp cụm lõi thay thế định kỳ và tư vấn xử lý kỹ thuật cho dòng máy lọc nước Barrier.</p>
       </div>
       <div class="cta__act">
         <a class="btn btn--light" href="lien-he.html">Xem thông tin liên hệ</a>
@@ -861,24 +861,24 @@ def cta_band():
 # Dữ liệu Câu hỏi thường gặp (FAQ) — 100% từ thông tin hiện có trên website
 FAQS_INDEX = [
     (
-        "Bao lâu thì gia đình nên thay lõi lọc BWT Barrier một lần?",
-        "Chu kỳ thay lõi định kỳ khuyến nghị là 12 tháng hoặc theo định mức 8.000 lít (BWT Barrier M) và 10.000 lít (BWT Barrier L). Với các model có bộ đếm Water Meter, thiết bị sẽ hiển thị phần trăm tuổi thọ lõi còn lại theo lượng nước đã dùng thực tế.",
+        "Bao lâu thì gia đình nên thay lõi lọc Barrier một lần?",
+        "Chu kỳ thay lõi định kỳ khuyến nghị là 12 tháng hoặc theo định mức 8.000 lít (Barrier M) và 10.000 lít (Barrier L). Với các model có bộ đếm Water Meter, thiết bị sẽ hiển thị phần trăm tuổi thọ lõi còn lại theo lượng nước đã dùng thực tế.",
     ),
     (
-        "Máy lọc nước BWT Barrier có dùng điện và xả nước thải không?",
-        "BWT Barrier chạy bằng chính áp lực nước trong đường ống nên không cần điện và không xả nước thải, giúp tiết kiệm điện nước và bảo vệ môi trường.",
+        "Máy lọc nước Barrier có dùng điện và xả nước thải không?",
+        "Barrier chạy bằng chính áp lực nước trong đường ống nên không cần điện và không xả nước thải, giúp tiết kiệm điện nước và bảo vệ môi trường.",
     ),
     (
-        "Nước sau lọc qua máy BWT Barrier có uống trực tiếp được không?",
+        "Nước sau lọc qua máy Barrier có uống trực tiếp được không?",
         "Nước sau lọc uống trực tiếp tại vòi. Hệ thống loại bỏ clo, gỉ sét, kim loại nặng, vi khuẩn nhưng giữ lại và bổ sung khoáng chất canxi, magie, kẽm có lợi cho cơ thể thay vì lọc sạch trơ.",
     ),
     (
-        "Chính sách bảo hành và đổi trả của BWT Barrier quy định như thế nào?",
+        "Chính sách bảo hành và đổi trả của Barrier quy định như thế nào?",
         "Thân máy được bảo hành chính hãng 36 tháng, đổi trả theo quy định trong 7 ngày nếu lỗi từ nhà sản xuất. Đội ngũ kỹ thuật hướng dẫn lắp đặt, thay lõi tại nhà và theo dõi lịch thay lõi định kỳ 12 tháng.",
     ),
     (
         "Nguồn nước có cặn trắng canxi (nước cứng) thì chọn model nào?",
-        "Đối với nguồn nước giếng khoan hoặc nước máy có độ cứng cao hay đóng cặn canxi ở ấm đun, model BWT Barrier H được trang bị lõi Softening chuyên làm mềm nước cứng, hạn chế cáu cặn canxi và giữ lại khoáng chất có lợi.",
+        "Đối với nguồn nước giếng khoan hoặc nước máy có độ cứng cao hay đóng cặn canxi ở ấm đun, model Barrier H được trang bị lõi Softening chuyên làm mềm nước cứng, hạn chế cáu cặn canxi và giữ lại khoáng chất có lợi.",
     ),
 ]
 
@@ -889,9 +889,9 @@ FAQS_INDEX = [
 def page_index():
     org_ld = ld(
         ld_org(), ld_website(),
-        ld_page("index.html", "Trung tâm bảo hành BWT Barrier",
+        ld_page("index.html", "Trung tâm bảo hành Barrier",
                 "Tiếp nhận bảo hành chính hãng, cung cấp cụm lõi định kỳ và kiểm tra kỹ thuật máy lọc nước "
-                "BWT Barrier.",
+                "Barrier.",
                 image="assets/img/og-image.jpg", ptype="WebPage", has_crumb=False,
                 main=abs_url("san-pham.html") + "#itemlist"),
         ld_faq(FAQS_INDEX),
@@ -936,9 +936,9 @@ def page_index():
     )
 
     return (
-        head("Trung tâm bảo hành BWT Barrier Art AI Series",
-             "Trung tâm bảo hành BWT Barrier: tiếp nhận bảo hành chính hãng, cung cấp cụm lõi và kiểm tra "
-             "kỹ thuật cho máy lọc nước BWT Barrier và Art AI Series.",
+        head("Trung tâm bảo hành Barrier Art AI Series",
+             "Trung tâm bảo hành Barrier: tiếp nhận bảo hành chính hãng, cung cấp cụm lõi và kiểm tra "
+             "kỹ thuật cho máy lọc nước Barrier và Art AI Series.",
              "index.html", org_ld)
         + topbar() + header("index.html")
         + """
@@ -947,9 +947,9 @@ def page_index():
 <section class="hero">
   <div class="wrap hero__in">
     <div>
-      <h1>Trung tâm bảo hành<br><em>BWT Barrier</em></h1>
+      <h1>Trung tâm bảo hành<br><em>Barrier</em></h1>
       <p class="hero__lead">
-        Tiếp nhận bảo hành chính hãng, cung cấp cụm lõi định kỳ và kiểm tra kỹ thuật máy lọc nước BWT Barrier trên phạm vi toàn quốc.
+        Tiếp nhận bảo hành chính hãng, cung cấp cụm lõi định kỳ và kiểm tra kỹ thuật máy lọc nước Barrier trên phạm vi toàn quốc.
       </p>
 
       <div class="hero__stats">
@@ -959,7 +959,7 @@ def page_index():
     </div>
     <div class="hero__media hero__media--photo">
       <img class="hero__photo" src="assets/img/bwt-barrier-service.jpg" width="1500" height="1001"
-           alt="Kỹ thuật viên trung tâm bảo hành BWT Barrier kiểm tra máy lọc nước tại nhà khách hàng"
+           alt="Kỹ thuật viên trung tâm bảo hành Barrier kiểm tra máy lọc nước tại nhà khách hàng"
            fetchpriority="high">
     </div>
   </div>
@@ -971,7 +971,7 @@ def page_index():
     <div class="sec__head">
       <span class="eyebrow">Dịch vụ khách hàng</span>
       <h2>Dịch vụ bảo hành &amp; kỹ thuật chính hãng</h2>
-      <p>Chính sách bảo hành chính hãng và các dịch vụ kỹ thuật định kỳ dành cho gia đình sử dụng máy lọc nước BWT Barrier.</p>
+      <p>Chính sách bảo hành chính hãng và các dịch vụ kỹ thuật định kỳ dành cho gia đình sử dụng máy lọc nước Barrier.</p>
     </div>
 
     <div class="svc-bento">
@@ -980,7 +980,7 @@ def page_index():
         <div class="svc-bento__badge">{ic_shield} Bảo hành chính hãng 36 tháng</div>
         <h3>Trung tâm tiếp nhận bảo hành chính hãng</h3>
         <p class="svc-bento__desc">
-          Thân máy lọc nước BWT Barrier được bảo hành chính hãng 36 tháng trên toàn quốc.
+          Thân máy lọc nước Barrier được bảo hành chính hãng 36 tháng trên toàn quốc.
           Chính sách đổi trả theo quy định trong 7 ngày nếu có lỗi từ nhà sản xuất.
         </p>
         <ul class="checklist svc-bento__checklist">
@@ -999,7 +999,7 @@ def page_index():
               <h4>Thay lõi lọc chính hãng</h4>
               <span class="svc-item__tag">Chính hãng</span>
             </div>
-            <p>Cung cấp cụm lõi thay thế chính hãng BWT Barrier M, L, H. Công nghệ One Touch tự thay lõi chỉ một thao tác xoay hoặc có kỹ thuật viên thay giúp tại nhà.</p>
+            <p>Cung cấp cụm lõi thay thế chính hãng Barrier M, L, H. Công nghệ One Touch tự thay lõi chỉ một thao tác xoay hoặc có kỹ thuật viên thay giúp tại nhà.</p>
           </div>
         </div>
 
@@ -1078,19 +1078,19 @@ def page_index():
   </div>
 </section>
 
-<!-- 3. Cầu nối Dòng sản phẩm BWT Barrier -->
+<!-- 3. Cầu nối Dòng sản phẩm Barrier -->
 <section class="sec">
   <div class="wrap">
     <div class="split">
       <div class="split__media">
         <img src="assets/img/bwt-giau-duong-chat.webp" width="1200" height="800" loading="lazy"
-             alt="Sơ đồ công nghệ lọc BWT Barrier: loại bỏ tạp chất, giữ lại khoáng chất có lợi">
+             alt="Sơ đồ công nghệ lọc Barrier: loại bỏ tạp chất, giữ lại khoáng chất có lợi">
       </div>
       <div class="split__body">
-        <span class="eyebrow">Dòng sản phẩm BWT Barrier</span>
-        <h2>Công nghệ lọc nước giàu dưỡng chất BWT Barrier</h2>
+        <span class="eyebrow">Dòng sản phẩm Barrier</span>
+        <h2>Công nghệ lọc nước giàu dưỡng chất Barrier</h2>
         <p>
-          BWT Barrier là dòng máy lọc nước lắp âm tủ cao cấp, vận hành bằng chính áp lực nước trong
+          Barrier là dòng máy lọc nước lắp âm tủ cao cấp, vận hành bằng chính áp lực nước trong
           đường ống — không cắm điện, không xả nước thải và bổ sung vi khoáng Magie, Kẽm có lợi cho tim mạch.
         </p>
         <ul class="checklist">
@@ -1099,20 +1099,20 @@ def page_index():
           <li>{chk}<span>Công nghệ One Touch: tự thay cụm lõi tại nhà dễ dàng chỉ với một thao tác xoay</span></li>
         </ul>
         <p style="margin-top:26px">
-          <a class="btn btn--primary" href="san-pham.html">Khám phá các dòng máy BWT Barrier &rarr;</a>
+          <a class="btn btn--primary" href="san-pham.html">Khám phá các dòng máy Barrier &rarr;</a>
         </p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 4. Vì sao chọn BWT Barrier -->
+<!-- 4. Vì sao chọn Barrier -->
 <section class="sec sec--tint">
   <div class="wrap">
     <div class="sec__head">
-      <span class="eyebrow">Vì sao chọn BWT Barrier</span>
+      <span class="eyebrow">Vì sao chọn Barrier</span>
       <h2>Sạch nhưng không mất đi khoáng chất</h2>
-      <p>Điểm khác biệt của BWT Barrier nằm ở triết lý lọc: không khử sạch trơ,
+      <p>Điểm khác biệt của Barrier nằm ở triết lý lọc: không khử sạch trơ,
          mà đưa nguồn nước về đúng thành phần khoáng có lợi cho cơ thể.</p>
     </div>
     <div class="fgrid">{feats}</div>
@@ -1127,7 +1127,7 @@ def page_index():
       <div class="faq-sidebar">
         <span class="eyebrow">Giải đáp thắc mắc</span>
         <h2>Câu hỏi thường gặp</h2>
-        <p>Những giải đáp chi tiết về dịch vụ bảo hành, thay lõi và đặc tính kỹ thuật máy lọc nước BWT Barrier.</p>
+        <p>Những giải đáp chi tiết về dịch vụ bảo hành, thay lõi và đặc tính kỹ thuật máy lọc nước Barrier.</p>
       </div>
 
       <!-- Cột phải: Accordion list -->
@@ -1156,13 +1156,13 @@ def page_index():
 def page_products():
     cards = "".join(product_card(p) for p in PRODUCTS)
     return (
-        head("Sản phẩm BWT Barrier — Máy lọc nước & bộ tiền xử lý",
-             "Máy lọc nước BWT Barrier M, L, H (bản thường và bản kèm bộ đếm Water Meter) "
+        head("Sản phẩm Barrier — Máy lọc nước & bộ tiền xử lý",
+             "Máy lọc nước Barrier M, L, H (bản thường và bản kèm bộ đếm Water Meter) "
              "cùng bộ tiền xử lý ion M, ion H — thông số kỹ thuật và tư vấn chọn model.",
              "san-pham.html",
              ld(ld_org(), ld_website(),
-                ld_page("san-pham.html", "Sản phẩm BWT Barrier",
-                        "Danh mục máy lọc nước và bộ tiền xử lý nước BWT Barrier.",
+                ld_page("san-pham.html", "Sản phẩm Barrier",
+                        "Danh mục máy lọc nước và bộ tiền xử lý nước Barrier.",
                         ptype="CollectionPage",
                         main=abs_url("san-pham.html") + "#itemlist"),
                 ld_crumb("san-pham.html", [("san-pham.html", "Sản phẩm")]),
@@ -1173,8 +1173,8 @@ def page_products():
 <main id="main">
 <section class="phead">
   <div class="wrap">
-    <h1>Sản phẩm BWT Barrier</h1>
-    <p>Các sản phẩm BWT Barrier đang phân phối tại Việt Nam. Chọn nhóm bên dưới để lọc nhanh
+    <h1>Sản phẩm Barrier</h1>
+    <p>Các sản phẩm Barrier đang phân phối tại Việt Nam. Chọn nhóm bên dưới để lọc nhanh
        giữa máy lọc nước uống trực tiếp, bản kèm bộ đếm Water Meter và bộ tiền xử lý cho máy điện giải.</p>
   </div>
 </section>
@@ -1187,7 +1187,7 @@ def page_products():
       <button class="tab" type="button" role="tab" data-filter="co-bo-dem" aria-selected="false">Có bộ đếm ({n_bd})</button>
       <button class="tab" type="button" role="tab" data-filter="tien-xu-ly" aria-selected="false">Bộ tiền xử lý ({n_tx})</button>
     </div>
-    <h2 class="visually-hidden">Danh sách sản phẩm BWT Barrier</h2>
+    <h2 class="visually-hidden">Danh sách sản phẩm Barrier</h2>
     <div class="pgrid">{cards}</div>
   </div>
 </section>
@@ -1267,7 +1267,7 @@ def page_product(p):
     </div>
 
     <div>
-      <p class="pd__brand">{catlabel} · BWT Barrier</p>
+      <p class="pd__brand">{catlabel} · Barrier</p>
       <h1>{name}</h1>
       <p style="color:var(--muted);font-size:1.03rem">{short}</p>
 
@@ -1337,14 +1337,14 @@ def page_product(p):
 # ============================================================
 def page_about():
     return (
-        head("Về chúng tôi — BWT Barrier | Nguồn Nước Trong Lành, Giàu Khoáng Chất",
-             "BWT Barrier hướng tới chuẩn mực mới về nước uống tại vòi: không chỉ làm sạch tạp chất "
+        head("Về chúng tôi — Barrier | Nguồn Nước Trong Lành, Giàu Khoáng Chất",
+             "Barrier hướng tới chuẩn mực mới về nước uống tại vòi: không chỉ làm sạch tạp chất "
              "mà còn bảo toàn và bổ sung các vi khoáng tự nhiên thiết yếu như Magie và Kẽm, "
              "nâng cao chất lượng sống và thân thiện với môi trường.",
              "ve-chung-toi.html",
              ld(ld_org(), ld_website(),
-                ld_page("ve-chung-toi.html", "Về chúng tôi — BWT Barrier",
-                        "BWT Barrier – Nguồn Nước Trong Lành, Giàu Khoáng Chất Cho Cả Gia Đình. "
+                ld_page("ve-chung-toi.html", "Về chúng tôi — Barrier",
+                        "Barrier – Nguồn Nước Trong Lành, Giàu Khoáng Chất Cho Cả Gia Đình. "
                         "Chuyên nghiên cứu và phát triển các giải pháp lọc nước chất lượng cao.",
                         image="assets/img/cong-nghe-loc-nuoc.webp",
                         ptype="AboutPage", main=ORG_ID),
@@ -1357,7 +1357,7 @@ def page_about():
 <section class="hero">
   <div class="wrap hero__in">
     <div>
-      <span class="hero__eyebrow">{ic_drop} BWT Barrier · Chuẩn mực nước uống</span>
+      <span class="hero__eyebrow">{ic_drop} Barrier · Chuẩn mực nước uống</span>
       <h1>Nguồn Nước Trong Lành,<br><em>Giàu Khoáng Chất</em></h1>
       <p class="hero__lead">
         Chuẩn mực nước uống tại vòi: lọc sạch tạp chất, bổ sung vi khoáng Magie &amp; Kẽm tự nhiên, nâng cao chất lượng sống cho cả gia đình.
@@ -1368,7 +1368,7 @@ def page_about():
     </div>
     <div class="hero__media">
       <img class="hero__photo" src="assets/img/nha-may-bwrbarrier.webp" width="1540" height="846"
-           alt="Nhà máy sản xuất BWT Barrier hiện đại đạt tiêu chuẩn quốc tế" fetchpriority="high">
+           alt="Nhà máy sản xuất Barrier hiện đại đạt tiêu chuẩn quốc tế" fetchpriority="high">
     </div>
   </div>
 </section>
@@ -1379,16 +1379,16 @@ def page_about():
     <div class="split">
       <div class="split__media">
         <img src="assets/img/cong-nghe-loc-nuoc.webp" width="1540" height="1371" loading="lazy"
-             alt="Sơ đồ công nghệ lọc nước phức hợp BWT Barrier">
+             alt="Sơ đồ công nghệ lọc nước phức hợp Barrier">
       </div>
       <div class="split__body prose">
         <span class="eyebrow">Câu chuyện thương hiệu</span>
         <h2>Nguồn nước tương lai</h2>
         <p>
-          <strong>Về BWT Barrier:</strong> Chuyên nghiên cứu và phát triển các giải pháp lọc nước dân dụng và thương mại chất lượng cao.
+          <strong>Về Barrier:</strong> Chuyên nghiên cứu và phát triển các giải pháp lọc nước dân dụng và thương mại chất lượng cao.
         </p>
         <p>
-          <strong>Định hướng phát triển:</strong> BWT Barrier kết hợp công nghệ kỹ thuật tiên tiến cùng kinh nghiệm xử lý các đặc tính nguồn nước phức tạp trên thế giới. Thương hiệu tập trung vào giải pháp nước uống có lợi cho sức khỏe, cân bằng giữa khả năng lọc sạch và việc duy trì dưỡng chất tự nhiên trong nước.
+          <strong>Định hướng phát triển:</strong> Barrier kết hợp công nghệ kỹ thuật tiên tiến cùng kinh nghiệm xử lý các đặc tính nguồn nước phức tạp trên thế giới. Thương hiệu tập trung vào giải pháp nước uống có lợi cho sức khỏe, cân bằng giữa khả năng lọc sạch và việc duy trì dưỡng chất tự nhiên trong nước.
         </p>
         <div class="trust__it" style="background:var(--sky-2);border-radius:14px;padding:16px 20px;margin-top:20px;border:1px solid var(--line)">
           {ic_award}
@@ -1442,7 +1442,7 @@ def page_about():
     <div class="sec__head">
       <span class="eyebrow">Giá trị vượt trội</span>
       <h2>Trụ cột giá trị &amp; Điểm nổi bật</h2>
-      <p>Bốn thế mạnh công nghệ tạo nên sự khác biệt cho các giải pháp lọc nước BWT Barrier</p>
+      <p>Bốn thế mạnh công nghệ tạo nên sự khác biệt cho các giải pháp lọc nước Barrier</p>
     </div>
     <div class="fgrid">
       <div class="fcard">
@@ -1475,13 +1475,13 @@ def page_about():
     <div class="split split--rev">
       <div class="split__media">
         <img src="assets/img/bwt-barrier-m-box.webp" width="900" height="900" loading="lazy"
-             alt="Hộp máy lọc nước BWT Barrier — Cam kết an toàn vật liệu và đồng hành dài hạn">
+             alt="Hộp máy lọc nước Barrier — Cam kết an toàn vật liệu và đồng hành dài hạn">
       </div>
       <div class="split__body prose">
         <span class="eyebrow">Trách nhiệm &amp; Phụng sự</span>
         <h2>Cam kết với khách hàng</h2>
         <p>
-          BWT Barrier cam kết bảo vệ sức khỏe gia đình bạn bằng dịch vụ chăm sóc trọn vòng đời sản phẩm:
+          Barrier cam kết bảo vệ sức khỏe gia đình bạn bằng dịch vụ chăm sóc trọn vòng đời sản phẩm:
         </p>
         <div style="display:flex;flex-direction:column;gap:20px;margin:24px 0">
           <div style="display:flex;gap:16px;align-items:flex-start">
@@ -1527,13 +1527,13 @@ def page_about():
 # ============================================================
 def page_contact():
     return (
-        head("Liên hệ BWT Barrier Việt Nam — Tư vấn, lắp đặt, bảo hành",
-             "Hotline " + HOTLINE_TEXT + " — tư vấn chọn máy lọc nước BWT Barrier phù hợp "
+        head("Liên hệ Barrier Việt Nam — Tư vấn, lắp đặt, bảo hành",
+             "Hotline " + HOTLINE_TEXT + " — tư vấn chọn máy lọc nước Barrier phù hợp "
              "với nguồn nước gia đình bạn, hỗ trợ lắp đặt và bảo hành chính hãng.",
              "lien-he.html",
              ld(ld_org(), ld_website(),
-                ld_page("lien-he.html", "Liên hệ BWT Barrier Việt Nam",
-                        "Hotline %s — tư vấn chọn máy lọc nước BWT Barrier, "
+                ld_page("lien-he.html", "Liên hệ Barrier Việt Nam",
+                        "Hotline %s — tư vấn chọn máy lọc nước Barrier, "
                         "lắp đặt và bảo hành." % HOTLINE_TEXT,
                         ptype="ContactPage",
                         main=abs_url("lien-he.html") + "#business"),
@@ -1591,7 +1591,7 @@ def page_contact():
     <div class="sec__head">
       <span class="eyebrow">Hệ thống phân phối</span>
       <h2>Mua hàng chính hãng ở đâu?</h2>
-      <p>Sản phẩm BWT Barrier được phân phối qua hệ thống showroom và các chuỗi bán lẻ lớn trên toàn quốc.
+      <p>Sản phẩm Barrier được phân phối qua hệ thống showroom và các chuỗi bán lẻ lớn trên toàn quốc.
          Gọi hotline để nhận báo giá và được hướng dẫn tới điểm bán gần bạn nhất.</p>
     </div>
     <div class="map">
@@ -1686,7 +1686,7 @@ def page_blog():
     return (
         head("Bài viết — Kiến thức lọc nước đầu nguồn và máy lọc nước",
              "Bài viết về lọc nước đầu nguồn, xử lý nước giếng khoan, cách chọn máy lọc nước gia đình và "
-             "chu kỳ thay lõi — từ trung tâm bảo hành BWT Barrier.",
+             "chu kỳ thay lõi — từ trung tâm bảo hành Barrier.",
              "bai-viet.html",
              ld(ld_org(), ld_website(),
                 ld_page("bai-viet.html", "Bài viết",
@@ -1780,12 +1780,12 @@ def page_article(a):
 # ============================================================
 def page_search():
     return (
-        head("Tìm kiếm — BWT Barrier Việt Nam",
-             "Tìm nhanh sản phẩm máy lọc nước và bộ tiền xử lý nước BWT Barrier.",
+        head("Tìm kiếm — Barrier Việt Nam",
+             "Tìm nhanh sản phẩm máy lọc nước và bộ tiền xử lý nước Barrier.",
              "tim-kiem.html",
              '<meta name="robots" content="noindex">'
              + ld(ld_org(), ld_website(),
-                  ld_page("tim-kiem.html", "Tìm kiếm", "Tìm sản phẩm BWT Barrier.",
+                  ld_page("tim-kiem.html", "Tìm kiếm", "Tìm sản phẩm Barrier.",
                           ptype="SearchResultsPage",
                           has_crumb=False)))
         + topbar() + header("san-pham.html")
@@ -1795,7 +1795,7 @@ def page_search():
 <section class="phead">
   <div class="wrap">
     <h1 id="search-page-title">Tìm kiếm</h1>
-    <p>Gõ tên model (BWT Barrier M, L, H), nhóm sản phẩm hoặc vấn đề nguồn nước bạn đang gặp.</p>
+    <p>Gõ tên model (Barrier M, L, H), nhóm sản phẩm hoặc vấn đề nguồn nước bạn đang gặp.</p>
     <form class="sform" action="tim-kiem.html" method="get" role="search">
       <label class="visually-hidden" for="search-page-input">Từ khoá</label>
       <input id="search-page-input" name="q" type="search" placeholder="Ví dụ: nước cứng, có bộ đếm">
@@ -1819,9 +1819,9 @@ def page_search():
 
 def page_404():
     return (
-        head("Không tìm thấy trang — BWT Barrier Việt Nam",
-             "Đường dẫn bạn vừa mở không tồn tại hoặc đã đổi tên. Quay lại trang chủ BWT Barrier "
-             "Việt Nam để xem máy lọc nước và bộ tiền xử lý nước BWT Barrier chính hãng.",
+        head("Không tìm thấy trang — Barrier Việt Nam",
+             "Đường dẫn bạn vừa mở không tồn tại hoặc đã đổi tên. Quay lại trang chủ Barrier "
+             "Việt Nam để xem máy lọc nước và bộ tiền xử lý nước Barrier chính hãng.",
              "404.html", '<meta name="robots" content="noindex">')
         + topbar() + header("index.html")
         + """

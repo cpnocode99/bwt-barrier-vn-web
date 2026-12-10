@@ -16,7 +16,7 @@ Mỗi bài là một dict:
   body      HTML nội dung, bắt đầu từ <p> hoặc <h2> (H1 do template sinh)
   keys      từ khoá không dấu cho ô tìm kiếm
 
-Quy ước nội dung (xem README): không dùng từ tuyệt đối, không nhắc "BWT" đứng một mình,
+Quy ước nội dung (xem README): không dùng từ tuyệt đối, viết "Barrier", không dùng chữ "BWT",
 không nêu chứng nhận. Link ra đối tác để nguyên dofollow (không rel="nofollow").
 """
 
@@ -236,8 +236,7 @@ giữa kiểm soát độ cứng và duy trì thành phần khoáng phù hợp v
 chất hòa tan.</p>
 
 <h3>2.2. Kết hợp các công nghệ xử lý theo từng chức năng</h3>
-<p>Bên cạnh công nghệ trao đổi ion, chúng tôi kết hợp nhiều thành phần vật liệu lọc trong bộ tiền lọc BWT
-Barrier ion nhằm đáp ứng các yêu cầu tiền xử lý khác nhau.</p>
+<p>Bên cạnh công nghệ trao đổi ion, chúng tôi kết hợp nhiều thành phần vật liệu lọc trong bộ tiền lọc Barrier ion nhằm đáp ứng các yêu cầu tiền xử lý khác nhau.</p>
 <div class="tblwrap">
 <table class="spec">
   <thead><tr><th scope="col">Công nghệ</th><td><strong>Vai trò trong quá trình tiền xử lý</strong></td></tr></thead>
@@ -432,7 +431,7 @@ nguồn nước và lựa chọn thiết bị phù hợp với nhu cầu gia đ�
 chỉ xử lý vài lít nước uống mỗi ngày. Hàng trăm lít còn lại — nước tắm, giặt, rửa bát, nước cấp cho
 bình nóng lạnh, máy giặt, vòi sen — đi thẳng từ đường ống vào nhà mà không qua bất kỳ lớp lọc nào.
 <strong>Lọc nước đầu nguồn</strong> (còn gọi là <strong>lọc tổng</strong>) sinh ra để xử lý phần nước đó.
-Ở châu Âu, BWT Barrier là thương hiệu nổi tiếng với cả <a %(TGDG)s>máy lọc nước gia đình</a> lẫn
+Ở châu Âu, Barrier là thương hiệu nổi tiếng với cả <a %(TGDG)s>máy lọc nước gia đình</a> lẫn
 <a %(TGLT)s>hệ thống lọc tổng đầu nguồn cho toàn bộ ngôi nhà</a> — hai lớp lọc bổ sung cho nhau chứ không
 thay thế nhau. Bài này nói về lớp thứ hai.</p>
 
@@ -479,7 +478,7 @@ về lâu dài.</p>
   <li>Nếu dùng máy điện giải ion kiềm, thêm <strong>bộ tiền xử lý</strong> ngay trước máy để bảo vệ buồng
       điện phân.</li>
 </ol>
-<p>Với lớp thứ hai, bạn có thể tham khảo <a href="san-pham.html">dòng máy lọc nước BWT Barrier</a> lắp âm tủ
+<p>Với lớp thứ hai, bạn có thể tham khảo <a href="san-pham.html">dòng máy lọc nước Barrier</a> lắp âm tủ
 — lọc bằng áp lực nước, không dùng điện, không xả nước thải.</p>
 
 <h2>Chi phí và bảo trì</h2>
@@ -552,9 +551,9 @@ sắt, mangan, độ cứng, pH quyết định cấu hình, không phải cảm
 <p>Nước ra khỏi hệ thống lọc tổng đã hết phèn, giảm cứng, không mùi — đủ sạch cho sinh hoạt nhưng chưa
 phải nước uống trực tiếp. Lớp thứ hai ở bếp có vài hướng:</p>
 <ul>
-  <li><strong>Máy lọc giữ khoáng</strong> như <a href="san-pham.html">BWT Barrier</a>: lọc tinh, giữ lại
+  <li><strong>Máy lọc giữ khoáng</strong> như <a href="san-pham.html">Barrier</a>: lọc tinh, giữ lại
       canxi, magie ở mức có lợi, không dùng điện, không nước thải. Với vùng nước cứng, bản
-      <a href="may-loc-nuoc-bwt-barrier-h.html">BWT Barrier H</a> có lõi làm mềm riêng.</li>
+      <a href="may-loc-nuoc-bwt-barrier-h.html">Barrier H</a> có lõi làm mềm riêng.</li>
   <li><strong>Máy điện giải ion kiềm</strong>: tạo nước kiềm giàu hydro. Với nước giếng, nên có thêm
       <a href="bo-tien-xu-ly-bwt-barrier-ion-h.html">bộ tiền xử lý</a> ngay trước máy để bảo vệ buồng điện
       phân. Nhóm <a %(TGDG)s>máy lọc nước ion kiềm cho gia đình</a> khá nhạy với nước đầu vào, nên tìm hiểu
@@ -612,7 +611,7 @@ máy phải gắn thêm lõi bù khoáng.</p>
 clo, kim loại nặng, vi khuẩn nhưng <strong>giữ lại canxi, magie</strong>. Ưu điểm: không cần điện, không
 nước thải, lắp gọn. Điều kiện: nước đầu vào cần tương đối sạch — nước máy đô thị, hoặc nước giếng đã qua
 lọc đầu nguồn.</p>
-<p>BWT Barrier — thương hiệu châu Âu nổi tiếng với cả <a %(TGDG)s>máy lọc nước gia đình</a> lẫn
+<p>Barrier — thương hiệu châu Âu nổi tiếng với cả <a %(TGDG)s>máy lọc nước gia đình</a> lẫn
 <a %(TGLT)s>lọc tổng đầu nguồn cho toàn bộ ngôi nhà</a> — có <a href="san-pham.html">dòng máy lọc uống</a>
 thuộc nhóm này, với ba bản M / L / H tương ứng ba tình huống nước: nước máy thông thường, hộ dùng nhiều
 nước, và nước cứng.</p>
@@ -642,9 +641,9 @@ luôn cần một <a href="bo-tien-xu-ly-bwt-barrier-ion-m.html">bộ tiền x�
 <h2>Gợi ý chọn theo hoàn cảnh</h2>
 <ul>
   <li><strong>Nước máy đô thị, gia đình 3–5 người, muốn gọn và ít tốn kém khi vận hành</strong> →
-      máy giữ khoáng lắp âm tủ. Bản <a href="may-loc-nuoc-bwt-barrier-m.html">BWT Barrier M</a> là điểm
+      máy giữ khoáng lắp âm tủ. Bản <a href="may-loc-nuoc-bwt-barrier-m.html">Barrier M</a> là điểm
       bắt đầu hợp lý; hộ đông người cân nhắc bản L với lõi 10.000 lít.</li>
-  <li><strong>Vùng nước cứng, ấm đun đóng cặn</strong> → bản <a href="may-loc-nuoc-bwt-barrier-h.html">BWT Barrier H</a>
+  <li><strong>Vùng nước cứng, ấm đun đóng cặn</strong> → bản <a href="may-loc-nuoc-bwt-barrier-h.html">Barrier H</a>
       có lõi làm mềm, hoặc RO nếu nước đầu vào còn kém hơn thế.</li>
   <li><strong>Nước giếng khoan chưa xử lý</strong> → lắp lọc đầu nguồn trước, rồi mới chọn máy uống.</li>
   <li><strong>Quan tâm nước kiềm, sẵn ngân sách</strong> → máy điện giải + bộ tiền xử lý.</li>
@@ -658,7 +657,7 @@ luôn cần một <a href="bo-tien-xu-ly-bwt-barrier-ion-m.html">bộ tiền x�
   <li><strong>Bảo hành ở đâu, ai tới nhà?</strong> Máy lọc là thiết bị lắp cố định — đơn vị bảo hành có
       kỹ thuật viên tận nơi quan trọng hơn nhiều so với máy để bàn.</li>
 </ol>
-<p>Với dòng BWT Barrier, trung tâm chúng tôi tiếp nhận bảo hành, cung cấp lõi và hỗ trợ kỹ thuật tận nơi —
+<p>Với dòng Barrier, trung tâm chúng tôi tiếp nhận bảo hành, cung cấp lõi và hỗ trợ kỹ thuật tận nơi —
 xem <a href="lien-he.html#bao-hanh">chính sách bảo hành</a> hoặc gọi hotline CSKH.</p>
 """,
     },
@@ -698,7 +697,7 @@ tích tụ, mà người dùng không nhận ra bằng mắt. Vì vậy thay lõ
   </tbody>
 </table>
 </div>
-<p>Với máy lọc kiểu cụm lõi đúc nguyên khối như <a href="san-pham.html">BWT Barrier</a>, cả bộ ba lõi được
+<p>Với máy lọc kiểu cụm lõi đúc nguyên khối như <a href="san-pham.html">Barrier</a>, cả bộ ba lõi được
 thay cùng lúc theo định mức <strong>8.000 lít</strong> (bản M, H) hoặc <strong>10.000 lít</strong> (bản L) —
 tương đương khoảng 12 tháng cho hộ 4 người dùng nước đều đặn.</p>
 
@@ -736,7 +735,7 @@ muộn không chỉ ảnh hưởng nước mà còn ảnh hưởng tuổi thọ 
 <a %(TGDG)s>máy lọc nước điện giải ion kiềm</a> cần tuân thủ chặt hơn so với máy lọc thông thường.</p>
 
 <h2>Thay lõi ở đâu, ai thay?</h2>
-<p>Với máy có cơ chế thay nhanh (như One Touch trên BWT Barrier), bạn có thể tự thay tại nhà trong vài phút
+<p>Với máy có cơ chế thay nhanh (như One Touch trên Barrier), bạn có thể tự thay tại nhà trong vài phút
 mà không cần dụng cụ. Nếu không chắc, hoặc muốn kỹ thuật viên kiểm tra luôn đường nước và áp lực, trung tâm
 bảo hành hỗ trợ tận nơi. Chúng tôi cũng <strong>nhắc lịch thay lõi</strong> cho khách hàng đã đăng ký —
 gọi <a href="lien-he.html">hotline CSKH</a> để đăng ký.</p>

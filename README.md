@@ -1,7 +1,7 @@
 # bwtbarrier.com.vn — website tĩnh
 
-Website **Trung tâm bảo hành BWT Barrier** — tiếp nhận bảo hành, thay lõi chính hãng và
-hỗ trợ kỹ thuật cho máy lọc nước BWT Barrier.
+Website **Trung tâm bảo hành Barrier** — tiếp nhận bảo hành, thay lõi chính hãng và
+hỗ trợ kỹ thuật cho máy lọc nước Barrier.
 Trang tĩnh: chỉ HTML + CSS + JS, không cần server, không database, không build tool ngoài Python.
 
 ---
@@ -62,7 +62,7 @@ build.py                            Bộ sinh HTML — sửa nội dung ở đâ
 Mở `build.py`, sửa khối ngay đầu file rồi chạy `python build.py`:
 
 ```python
-SITE_NAME    = "Trung tâm bảo hành BWT Barrier"
+SITE_NAME    = "Trung tâm bảo hành Barrier"
 HOTLINE_TEXT = "0896 613 768"                             # số hiển thị (hotline CSKH)
 HOTLINE_TEL  = "0896613768"                              # số cho link tel:
 ADDRESS      = "90 Đinh Thị Thi, Hiệp Bình, Hồ Chí Minh"
@@ -309,14 +309,15 @@ Khi viết thêm nội dung cho site, giữ hai quy tắc sau:
 
 1. **Không dùng từ ngữ tuyệt đối** — tránh "số 1", "nhất", "duy nhất", "100%", "hoàn toàn",
    "triệt để", "hàng đầu"… Viết theo hướng mô tả sự thật kiểm chứng được.
-2. **Luôn viết đủ "BWT Barrier"**. Không để "BWT" đứng một mình và **không nhắc tới
-   "BWT Group"** hay lịch sử tập đoàn.
+2. **Chỉ viết "Barrier", không dùng chữ "BWT"** (từ 12/2026). Không nhắc tới
+   "BWT Group" hay lịch sử tập đoàn. Đường dẫn (`/may-loc-nuoc-bwt-barrier-m`…) và tên miền
+   giữ nguyên chữ `bwt` để không gãy link cũ.
 3. **Không nêu chứng nhận** — bỏ mọi nhắc đến WQA, NSF, ISO, CO/CQ.
 
 Kiểm tra nhanh sau khi build:
 
 ```bash
 grep -ohiE "(nhất|số 1|100%|hoàn toàn|triệt để|hàng đầu|duy nhất)" *.html
-grep -ohP "BWT(?!\s(?:Barrier|BARRIER|WATER|Water))" *.html   # phải rỗng
+grep -oh "BWT" *.html                                          # phải rỗng
 grep -ohiE "WQA|NSF|ISO|chứng nhận|CO/CQ" *.html               # phải rỗng
 ```
