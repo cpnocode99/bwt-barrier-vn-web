@@ -407,9 +407,9 @@ IC = {
 
 def logo_img(white=False):
     """Logo BARRIER chính thức. white=True dùng cho nền tối (footer)."""
-    f = "barrier-logo-white.webp" if white else "barrier-logo.webp"
-    return ('<img class="logo__img" src="assets/img/{f}" width="1200" height="225" '
-            'alt="BARRIER — BWT Water Filters">').format(f=f)
+    f = "barrier-logo-white-v2.webp" if white else "barrier-logo-v2.webp"
+    return ('<img class="logo__img" src="assets/img/{f}" width="1200" height="228" '
+            'alt="BARRIER">').format(f=f)
 
 
 # ============================================================
@@ -570,8 +570,8 @@ def ld_org():
                        "BWT Barrier tại Việt Nam.",
         "logo": {
             "@type": "ImageObject", "@id": LOGO_ID,
-            "url": abs_url("assets/img/barrier-logo.webp"),
-            "width": 1200, "height": 225, "caption": "BWT Barrier",
+            "url": abs_url("assets/img/barrier-logo-v2.webp"),
+            "width": 1200, "height": 228, "caption": "Barrier",
         },
         "image": {"@id": LOGO_ID},
         "telephone": HOTLINE_TEL,

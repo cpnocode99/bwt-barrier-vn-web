@@ -41,8 +41,8 @@ sitemap.xml, robots.txt
 assets/css/style.css                Toàn bộ CSS
 assets/js/search-index.js           Chỉ mục tìm kiếm (data)
 assets/js/main.js                   Menu, search, tab lọc, gallery, form
-assets/img/barrier-logo.png         Logo BARRIER (xanh, dùng ở header)
-assets/img/barrier-logo-white.png   Logo BARRIER (trắng, dùng ở footer)
+assets/img/barrier-logo-v2.webp       Logo BARRIER (xanh, dùng ở header) — bản 12/2026, không còn dòng "BWT Water Filters"
+assets/img/barrier-logo-white-v2.webp Logo BARRIER (trắng, dùng ở footer)
 assets/img/favicon.ico              Favicon (16/32/48) + favicon-32.png
 assets/img/apple-touch-icon.png     Icon 180px cho iOS
 assets/img/*-hero.webp              Ảnh sản phẩm đã tách nền (WebP trong suốt)
